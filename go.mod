@@ -5,11 +5,10 @@ go 1.27.0
 require (
 	github.com/alecthomas/kong v1.17.0
 	github.com/aws/aws-sdk-go-v2 v1.49.0
-	github.com/aws/aws-sdk-go-v2/config v1.33.25
+	github.com/aws/aws-sdk-go-v2/config v1.33.26
 	github.com/aws/aws-sdk-go-v2/service/ecs v1.106.3
 	github.com/aws/aws-sdk-go-v2/service/secretsmanager v1.51.3
 	github.com/kayac/ecspresso/v2 v2.8.9
-	github.com/kayac/ecspresso/v3 v3.0.1
 )
 
 require (
