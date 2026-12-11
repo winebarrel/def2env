@@ -9,7 +9,6 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/ecs v1.107.1
 	github.com/aws/aws-sdk-go-v2/service/secretsmanager v1.52.1
 	github.com/kayac/ecspresso/v2 v2.8.9
-	github.com/kayac/ecspresso/v3 v3.0.1
 )
 
 require (
@@ -110,7 +109,7 @@ require (
 	github.com/itchyny/gojq v0.12.19 // indirect
 	github.com/itchyny/timefmt-go v0.1.8 // indirect
 	github.com/kayac/go-config v0.7.0 // indirect
-	github.com/klauspost/compress v1.19.2 // indirect
+	github.com/klauspost/compress v1.20.2 // indirect
 	github.com/klauspost/cpuid/v2 v2.4.0 // indirect
 	github.com/kylelemons/godebug v1.1.0 // indirect
 	github.com/mattn/go-colorable v0.1.14 // indirect
