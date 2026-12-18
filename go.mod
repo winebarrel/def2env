@@ -9,6 +9,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/ecs v1.109.1
 	github.com/aws/aws-sdk-go-v2/service/secretsmanager v1.53.2
 	github.com/kayac/ecspresso/v2 v2.8.9
+	github.com/kayac/ecspresso/v3 v3.0.1
 )
 
 require (
